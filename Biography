@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  my bio </title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background: linear-gradient(135deg, #00ff00 0%, #008800 100%);
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,255,0,0.3);
+        }
+
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 5px solid #ff0000;
+            margin: 0 auto 20px;
+            background: linear-gradient(45deg, #ff0000, #ff6666);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: white;
+            font-weight: bold;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            color: #ff0000;
+        }
+
+        .tagline {
+            font-size: 1.5em;
+            color: #00ff00;
+            margin-bottom: 20px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .info-card {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+            padding: 25px;
+            border-radius: 15px;
+            border-left: 5px solid #00ff00;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .info-card.red {
+            border-left-color: #ff0000;
+        }
+
+        h2 {
+            color: #00ff00;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+
+        .info-card.red h2 {
+            color: #ff0000;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            padding: 10px 0;
+            border-bottom: 1px solid #333;
+        }
+
+        li:last-child {
+            border-bottom: none;
+        }
+
+        .contact-info {
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(135deg, #ff0000 0%, #990000 100%);
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+
+        .contact-info h2 {
+            color: #00ff00;
+            margin-bottom: 20px;
+        }
+
+        .contact-details {
+            font-size: 1.3em;
+            margin-bottom: 15px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .social-btn {
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #00ff00 0%, #008800 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+
+        .social-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,255,0,0.4);
+        }
+
+        .age-badge {
+            display: inline-block;
+            background: #ff0000;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .profile-img {
+                width: 150px;
+                height: 150px;
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="profile-img">N/E</div>
+            <h1>LYCIS</h1>
+            <div class="tagline">Кибербезопасность & Разработка</div>
+        </header>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <h2>👨‍💻 Обо мне</h2>
+                <ul>
+                    <li><strong>Возраст:</strong> 16 лет <span class="age-badge">16+</span></li>
+                    <li><strong>Специализация:</strong> коммьюнити вк</li>
+                    <li><strong>Опыт:</strong> год в км </li>
+                    <li><strong>клан:</strong> дистофеевы </li>
+                </ul>
+            </div>
+
+            <div class="info-card red">
+                <h2>🎯 Деятельность</h2>
+                <ul>
+                    <li>ОСИНТ</li>
+                    <li>ДОКС</li>
+                    <li>Анализ уязвимостей</li>
+                    <li>Консультации по безопасности</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <h2>🏆 Участик</h2>
+                <ul>
+                    <li>Сообщества AKADA COMMUNITY</li>
+                    <li>Ассоциация кибербезопасности</li>
+                    <li>DDOS ATTCK</li>
+                    <li>Osint проекты</li>
+                </ul>
+            </div>
+
+            <div class="info-card red">
+                <h2>🛠 Навыки</h2>
+                <ul>
+                    <li>КОДИНГ</li>
+                    <li>ОСИНТ</li>
+                    <li>ХЕЛПЕР</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="contact-info">
+            <h2>📞 связь со мной</h2>
+            <div class="contact-details">
+                <p><strong>Telegram:</strong> @Llydskaya_sfera</p>
+                <p><strong>Телефон:</strong> +5 (XXX) XXX-XX-XX</p>
+            </div>
+
+    <script>
+        // Простая анимация для карточек
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.info-card');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(50px)';
+                
+                setTimeout(() => {
+                    card.style.transition = 'all 0.6s ease';
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 200);
+            });
+        });
+    </script>
+</body>
+</html>
